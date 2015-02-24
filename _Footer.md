@@ -1,1 +1,1 @@
-[[Getting Started]] | [[Configuration]] | [[Customization]] Copyright © 2005-2015 Alfresco Software, Ltd. and others.
+[[Getting Started]] | [[Configuration]] | [[Customization]] | [[Cookbooks]]
