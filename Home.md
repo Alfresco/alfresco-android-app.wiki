@@ -2,7 +2,7 @@
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the Alfresco  Android project. If this is your first time hearing about Alfresco, we recommend starting with the [Alfresco website](http://www.alfresco.com).
 
-# What Is Alfresco Mobile?
+## What Is Alfresco Mobile?
 
 Alfresco Mobile connects to Alfresco in the cloud and Alfresco on premise servers (3.4 and above) to provide safe access to your corporate documents on the go. 
 
