@@ -1,23 +1,14 @@
 ## Librairies
 
 * [Alfresco Mobile SDK][1] v1.4.0 
-
 * [Picasso][1] v2.2.0 
-
 * [OkHTTP][9] v1.5.2
-
 * [Otto][7] v1.3.4
-
 * [Crouton][8] v1.8.4
-
 * [Android Split Pane Layout][2] v1.0.0 	 
-
 * [Telescope][3] v1.0.0  
-
 * [SmoothProgressBar][5] v0.4.0
-
 * [ImageViewZoom][6] v1.0.1 
-
 * [PagerSlidingTabStrip][4] v1.0.1
 
 License
@@ -26,17 +17,11 @@ License
 __Apache 2.0 License__
 
 * [Picasso][1]
-
 * [Otto][7]
-
 * [Android Split Pane Layout][2]	 
-
 * [Telescope][3]  
-
 * [SmoothProgressBar][5] 
-
 * [PagerSlidingTabStrip][4]
-
 * [Crouton][8]
 
 
