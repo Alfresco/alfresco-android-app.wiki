@@ -1,1 +1,1 @@
-Getting Started | Build |
+[Getting Started](http://www.google.fr) | Build |
