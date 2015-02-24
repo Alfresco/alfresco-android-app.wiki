@@ -3,7 +3,7 @@
 Server Side Configuration enable administrators to define a personalized experience for Mobile users.
 Since Alfresco Android 1.3 this feature is available in "preview/non supported" mode. 
 
-## [[Version 0.1]]
+## [[Configuration v0.1]]
 
 #### Prerequisites
 
@@ -17,7 +17,7 @@ Since Alfresco Android 1.3 this feature is available in "preview/non supported" 
 * Enable My Files shortcut
 * Enable Shared Files shortcut (4.2 only)
 
-## [[Version Beta]] 
+## [[Configuration Beta]]
 
 #### Prerequisites
 
