@@ -1,4 +1,57 @@
-Welcome to **Alfresco Android Application**.
+# Welcome to **Alfresco Android Application**.
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the Alfresco  Android project. If this is your first time hearing about Alfresco, we recommend starting with the [Alfresco website](http://www.alfresco.com).
 
+# What Is Alfresco Mobile?
+
+Alfresco Mobile connects to Alfresco in the cloud and Alfresco on premise servers (3.4 and above) to provide safe access to your corporate documents on the go. 
+
+Alfresco Mobile connects to your Alfresco repository using your Alfresco log-in credentials (over HTTP or HTTPS), and manages user access based on their permissions.
+
+<center><a href="https://play.google.com/store/apps/details?id=org.alfresco.mobile.android.application">
+  <img alt="Get it on Google Play"
+       src="https://developer.android.com/images/brand/en_generic_rgb_wo_45.png" />
+</a> </center>
+
+
+Alfresco Mobile is based on top of our Alfresco Android SDK. More information on Alfresco Android SDK can be found on our [developer portal](http://developer.alfresco.com/mobile).
+
+
+## Build
+
+Details on building can be found on the [Getting Started](https://github.com/Alfresco/alfresco-android-app/wiki/Getting-Started) page of the wiki.
+
+
+## Documentation
+
+Full user documentation can be found on [Alfresco Documentation website](http://docs.alfresco.com/android/topics/mobile-overview.html).
+
+More information can be found on our [developer portal](https://www.alfresco.com/develop), on our [website](https://www.alfresco.com/solutions/mobile-content-management), our [wiki](http://wiki.alfresco.com/wiki/Mobile) and [project wiki]((https://github.com/Alfresco/alfresco-android-app/wiki).
+
+
+## Getting Help
+
+If you are experiencing problems with the application or need help please consult the [Alfresco Mobile Forum](http://forums.alfresco.com/forum/end-user-discussions/alfresco-mobile).
+
+If you spot a bug please, then please raise an issue in our [JIRA](https://issues.alfresco.com/jira/browse/MOBILE/) or directly on [Github](https://github.com/Alfresco/alfresco-android-app/issues?q=is%3Aopen+sort%3Acreated-desc)
+
+
+## Contributions
+
+If you would like to contribute code you can do so through GitHub by forking the repository and sending a pull request.</br>
+When submitting code, please make every effort to follow existing conventions and style in order to keep the code as readable as possible.</br>
+Before your code can be accepted into the project you must also sign the Individual Contributor License Agreement (CLA).
+
+
+## License
+
+
+    Alfresco Mobile for Android 1.5
+
+    Copyright © 2015 Alfresco Software, Ltd. and others.
+
+    This product distribution is made available under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0.html).
+
+
+Portions of this product distribution require certain copyright or other notices to be included with the product distribution. These notices may also appear in individual source files. 
+Follow [Module Licenses](https://github.com/Alfresco/alfresco-android-app/wiki/Module-Licenses) to have the list of licenses and modules used.
