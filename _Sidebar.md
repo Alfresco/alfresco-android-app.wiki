@@ -1,4 +1,7 @@
-**Getting Start**
+**Getting Started**
+
+
+**Configuration**
 
 
 **Customization**
