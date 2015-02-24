@@ -4,7 +4,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## What Is Alfresco Mobile?
 
-Alfresco Mobile connects to Alfresco in the cloud and Alfresco on premise servers (3.4 and above) to provide safe access to your corporate documents on the go. 
+Alfresco Mobile connects to Alfresco in the cloud and Alfresco on premise servers (4.0 and above) to provide safe access to your corporate documents on the go. 
 
 Alfresco Mobile connects to your Alfresco repository using your Alfresco log-in credentials (over HTTP or HTTPS), and manages user access based on their permissions.
 
@@ -53,4 +53,4 @@ Before your code can be accepted into the project you must also sign the Individ
 
 
 Portions of this product distribution require certain copyright or other notices to be included with the product distribution. These notices may also appear in individual source files. 
-Follow [Module Licenses](https://github.com/Alfresco/alfresco-android-app/wiki/Module-Licenses) to have the list of licenses and modules used.
+Follow [3rd-Party-Librairies] to have the list of librairies licenses used.
