@@ -12,10 +12,9 @@ Since Alfresco Android 1.3 this feature is available in "preview/non supported" 
 
 #### Features 
 
+* Configure Repository Information
 * Configure Main Menu
-* Display / Hide Main Menu Item
-* Enable My Files shortcut
-* Enable Shared Files shortcut (4.2 only)
+* Configure Views
 
 ## [[Configuration Beta]]
 
