@@ -1,11 +1,3 @@
-# Alfresco Mobile Application
-
-    Alfresco Mobile for Android 1.5
-
-    Copyright © 2014 Alfresco Software, Ltd. and others.
-
-    This product distribution is made available under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0.html).
-
 ## Librairies
 
 * [Alfresco Mobile SDK][1] v1.4.0 
