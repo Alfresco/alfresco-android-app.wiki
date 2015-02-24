@@ -4,7 +4,7 @@
 **[[Configuration]]**
 
 
-**[[Customization]]**
+**[[Customisation]]**
 
 
 **[[Cookbook]]**
