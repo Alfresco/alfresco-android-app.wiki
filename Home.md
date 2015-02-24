@@ -14,9 +14,6 @@ Alfresco Mobile connects to your Alfresco repository using your Alfresco log-in 
 </a> </center>
 
 
-Alfresco Mobile is based on top of our Alfresco Android SDK. More information on Alfresco Android SDK can be found on our [developer portal](http://developer.alfresco.com/mobile).
-
-
 ## Build
 
 Details on building can be found on the [Getting Started](https://github.com/Alfresco/alfresco-android-app/wiki/Getting-Started) page of the wiki.
