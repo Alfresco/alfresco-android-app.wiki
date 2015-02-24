@@ -1,1 +1,1 @@
-[Getting Started](http://www.google.fr) | Build | Copyright © 2005-2015 Alfresco Software, Ltd. and others.
+[[Getting Started]] | [[Build]] | Copyright © 2005-2015 Alfresco Software, Ltd. and others.
