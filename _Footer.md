@@ -1,1 +1,1 @@
-[[Getting Started]] | [[Configuration]] | [[Customization]] | [[Cookbooks]]
+[[Getting Started]] | [[Configuration]] | [[Customisation]] | [[Cookbooks]]
