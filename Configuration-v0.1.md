@@ -1,5 +1,7 @@
 ## Overview
 
+## Usage
+
 ## Configuration available
 
 #### Repository
