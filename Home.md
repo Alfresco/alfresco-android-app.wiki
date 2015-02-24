@@ -8,13 +8,15 @@ Alfresco Mobile connects to Alfresco in the cloud and Alfresco on premise server
 
 Alfresco Mobile connects to your Alfresco repository using your Alfresco log-in credentials (over HTTP or HTTPS), and manages user access based on their permissions.
 
+## Where can I find it ?
+
 <center><a href="https://play.google.com/store/apps/details?id=org.alfresco.mobile.android.application">
   <img alt="Get it on Google Play"
        src="https://developer.android.com/images/brand/en_generic_rgb_wo_45.png" />
 </a> </center>
 
 
-## Build
+## How to Build it ?
 
 Details on building can be found on the [Getting Started](https://github.com/Alfresco/alfresco-android-app/wiki/Getting-Started) page of the wiki.
 
@@ -23,7 +25,7 @@ Details on building can be found on the [Getting Started](https://github.com/Alf
 
 Full user documentation can be found on [Alfresco Documentation website](http://docs.alfresco.com/android/topics/mobile-overview.html).
 
-More information can be found on our [developer portal](https://www.alfresco.com/develop), on our [website](https://www.alfresco.com/solutions/mobile-content-management), our [wiki](http://wiki.alfresco.com/wiki/Mobile) and [project wiki]((https://github.com/Alfresco/alfresco-android-app/wiki).
+More information can be found on our [developer portal](https://www.alfresco.com/develop), on our [website](https://www.alfresco.com/solutions/mobile-content-management), our [wiki](http://wiki.alfresco.com/wiki/Mobile) and [project wiki](https://github.com/Alfresco/alfresco-android-app/wiki).
 
 
 ## Getting Help
@@ -35,8 +37,8 @@ If you spot a bug please, then please raise an issue in our [JIRA](https://issue
 
 ## Contributions
 
-If you would like to contribute code you can do so through GitHub by forking the repository and sending a pull request.</br>
-When submitting code, please make every effort to follow existing conventions and style in order to keep the code as readable as possible.</br>
+If you would like to contribute code you can do so through GitHub by forking the repository and sending a pull request.<br/>
+When submitting code, please make every effort to follow existing conventions and style in order to keep the code as readable as possible.<br/>
 Before your code can be accepted into the project you must also sign the Individual Contributor License Agreement (CLA).
 
 
