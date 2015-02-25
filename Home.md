@@ -21,7 +21,7 @@ Alfresco Mobile connects to your Alfresco repository using your Alfresco log-in 
 Details on building can be found on the [Getting Started](https://github.com/Alfresco/alfresco-android-app/wiki/Getting-Started) page of the wiki.
 
 
-## How are  organized the different git branches ? 
+## How are organized the different Git branches ? 
 
 The master branch is the current latest stable branch.
 
