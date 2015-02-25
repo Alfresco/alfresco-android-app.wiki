@@ -9,7 +9,4 @@
 **[[Customisation]]**
 
 
-**[[Cookbook]]**
-
-
 **[[3rd Party Librairies]]**
