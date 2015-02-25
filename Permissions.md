@@ -1,20 +1,15 @@
+We ask to access the following information and permissions, so we can provide you with a better experience.
+
+> We are super serious about your data and your privacy. So we will never, ever share any of your personal information without your explicit agreement.
+
 ## Network communication
-
-#### Full network access
-**Definition** : Allows applications to open network sockets. <br/>
-**Application Usage** : Access Alfresco OnPremise or Alfresco Cloud servers.
-
-#### View network connections
-**Definition**: Allows applications to access information about networks ie.detect if the device use a mobile (3G, 4G...) or Wifi networking.<br/>
-**Application Usage**: Used during sync process and server connection
+The application requires network access to connect to Alfresco OnPremise or Alfresco Cloud servers. We also need access to networks information ie.detect if the device use a mobile (3G, 4G...) or Wifi networking.
 
 ## Storage
+The application saved (sync or download) files from Alfresco OnPremise or Alfresco Cloud servers. To persist them the applications requires storage permission.
 
-#### Modify or delete the contents of your USB storage
-**Definition**: Allows an application to write to external storage.<br/>
-**Application Usage**: Used to store files from Alfresco OnPremise or Alfresco Cloud servers (sync or download)
-System tools
+## System tools
+Starting from Alfresco Android 1.5 it's possible to install shortcut from the application to the HomeScreen Device.
 
-#### Test access to protected storage
-**Definition**: Allows an application to read from external storage.<br/>
-**Application Usage**: Used to read stored files inside the device (previous downloaded files or to pick files during the upload)
+## Your accounts & Sync settings 
+This set of permission adds Alfresco to the list of accounts on your phone/tablet, just like with Google, Facebook or Twitter. In the background, we can synchronise all of your favorite document and other data from your user account. 
