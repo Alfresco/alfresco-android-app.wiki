@@ -44,6 +44,11 @@ Redo the same for files in folder
 * Open Build Variants View
 * Select **release** for **foundation** project
 * Select **customRelease** for **alfresco-mobile-android** project
+
+<p align="center">
+[[Images/customBuildVariants.PNG|align=center]]
+</p>
+
 * Wait the end of the automatic build
 * Launch the application
 * APK is available at **Root project folder\alfresco-mobile-android\build\outputs\apk**
