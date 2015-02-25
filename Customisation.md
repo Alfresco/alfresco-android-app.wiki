@@ -1,4 +1,4 @@
-Sometimes configuration might not be enough to fulfill your requirement. In this case you have to fork/override to add your own views and business logic.<br/>
+Sometimes configuration might not be enough to fulfill your requirement. In this case you have to fork/override to add custom views and business logic.<br/>
 
 Thanks to Android Gradle Build system, it's easier now to customise an Android application with Android Studio.<br/>
 
@@ -30,6 +30,14 @@ Inside **alfresco-mobile-android\src\custom\res\values\** folder, Open/create an
 Rename 
 * **app_name** to  *Custom*
 
+(Optional) Redo the same for files in folder 
+* Deutsch: alfresco-mobile-android\src\custom\res\values-de\
+* Spanish: alfresco-mobile-android\src\custom\res\values-es\
+* French: alfresco-mobile-android\src\custom\res\values-fr\
+* Italian: alfresco-mobile-android\src\custom\res\values-it\
+* Japanse: alfresco-mobile-android\src\custom\res\values-ja\
+* Simplified Chinese: alfresco-mobile-android\src\custom\res\values-zh-rCN\
+
 #### Application Icons
 Alfresco Application has 2 different applications icons:
 * **ic_application_icon.png** which is the launcher icon used mostly outside the application.
@@ -41,7 +49,6 @@ Redo the same for files in folder
 * alfresco-mobile-android\src\custom\res\drawable-hdpi\
 * alfresco-mobile-android\src\custom\res\drawable-mdpi\
 
-
 ## Build the application
 
 ####In Android Studio
@@ -50,10 +57,15 @@ Redo the same for files in folder
 * Select **customRelease** for **alfresco-mobile-android** project
 * Wait the end of the automatic build
 * Launch the application
+* APK is available at **Root project folder\alfresco-mobile-android\build\outputs\apk**
+* Your application file is : **alfresco-mobile-android-custom-release-1.5.0-SNAPSHOT.apk**
 
 ####In command line
-* Open Command Prompt Variants View
-
+* Open a Command Prompt in root project folder
+* Tap and execute **gradlew assembleCustomRelease**
+* Wait the end of the build
+* Go to **Root project folder\alfresco-mobile-android\build\outputs\apk**
+* Your application file is : **alfresco-mobile-android-custom-release-1.5.0-SNAPSHOT.apk**
 
 ####More informations
 * [Building and Running from Android Studio](http://developer.android.com/tools/building/building-studio.html)
