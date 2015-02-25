@@ -4,11 +4,16 @@ Historically this project used Maven as build system with [Android Maven Plugin]
 At that time it was the best choice to build an Android application.</br>
 Regarding the evolution of Android and Android tools we decided to switch to [Gradle](http://tools.android.com/tech-docs/new-build-system/user-guide) .
 
-So starting from version 1.5 the Alfresco Android Application can be build only with Gradle and [Android Studio](http://developer.android.com/tools/studio/index.html)
+So starting from version 1.5 the Alfresco Android Application can be build only with Gradle and [Android Studio][1]
+
+#### Recommendations
+Even if it's possible to create the Android application via gradle command line, we heavily recommends to use [Android Studio][1].
 
 ## Build the application
 
-####In Android Studio
+#### In Android Studio
+Please follow the [[Prerequisites]] if you haven't Android Studio installed and configured.
+
 * Open Build Variants View
 * Select **release** for **foundation** project
 * Select **customRelease** for **alfresco-mobile-android** project
@@ -17,7 +22,7 @@ So starting from version 1.5 the Alfresco Android Application can be build only 
 * APK is available at **Root project folder\alfresco-mobile-android\build\outputs\apk**
 * Your application file is : **alfresco-mobile-android-custom-release-1.5.0-SNAPSHOT.apk**
 
-####In command line
+#### In command line
 * Open a Command Prompt in root project folder
 * Tap and execute **gradlew assembleCustomRelease**
 * Wait the end of the build
@@ -27,3 +32,6 @@ So starting from version 1.5 the Alfresco Android Application can be build only 
 ####More informations
 * [Building and Running from Android Studio](http://developer.android.com/tools/building/building-studio.html)
 * [Building and Running from the Command Line](http://developer.android.com/tools/building/building-cmdline.html)
+
+
+[1]: http://developer.android.com/tools/studio/index.html
