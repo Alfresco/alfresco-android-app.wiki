@@ -1,6 +1,9 @@
 ## Introduction
 
 Server Side Configuration enable administrators to define a personalized experience for Mobile users.<br/>
+It requires any code modification or any customisation on the application side. Everything is done on server side.<br/>
+
+#### Remarks
 Since Alfresco Android 1.3 this feature is available in **"preview/non supported"** mode. 
 
 ## [[Configuration v0.1]]
