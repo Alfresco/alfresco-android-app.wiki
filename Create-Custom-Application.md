@@ -1,4 +1,6 @@
+##Introduction
 Defined in **\alfresco-mobile-android\build.gradle** we provide a **Gradle Build Variant** named **"custom"**. 
+This product flavor allows any developer to create a custom version of the application with minimum code modification. It's a kind of playground. 
 
 NB : For more information on [Gradle Build Variant](http://developer.android.com/tools/building/configuring-gradle.html#workBuildVariants)
 
