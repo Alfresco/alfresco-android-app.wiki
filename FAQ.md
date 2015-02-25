@@ -2,7 +2,7 @@
 
 [[Android Development Links]] is the right wiki page to start.
 
-#### Which permissions the Android app use and what for ?
+#### Which permissions the Android app uses and what for ?
 
 Every time you install an app in Android, you're presented with the list of permissions the app requires in order to work. The list of permissions used is explained in details inside [[Permissions]] page of the wiki.
 
