@@ -1,4 +1,3 @@
-## Create custom application
 Defined in **\alfresco-mobile-android\build.gradle** we provide a **Gradle Build Variant** named **"custom"**. 
 
 NB : For more information on [Gradle Build Variant](http://developer.android.com/tools/building/configuring-gradle.html#workBuildVariants)
