@@ -32,3 +32,8 @@ Since Alfresco Android 1.3 this feature is available in **"preview/non supported
 * Display / Hide Main Menu Item
 * Enable My Files shortcut
 * Enable Shared Files shortcut (4.2 only)
+
+
+#### Samples
+
+* [[0.1: Simple Configuration]]
