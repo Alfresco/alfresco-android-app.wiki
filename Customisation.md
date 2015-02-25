@@ -10,6 +10,10 @@ The following steps describe how to create a custom application based on the off
 * [Fork](https://guides.github.com/activities/forking/) & Check out [Alfresco Android project](https://github.com/Alfresco/alfresco-android-app) in github 
 * Import the project in Android Studio
 
+[[Create custom application]]
+
+
+
 ## Create custom application
 Defined in **\alfresco-mobile-android\build.gradle** we provide a **Gradle Build Variant** named **"custom"**. 
 
