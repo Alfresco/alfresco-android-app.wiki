@@ -10,13 +10,13 @@ There's not only one solution to run an Android application. Below you will find
 * [Configure an Android device](http://developer.android.com/tools/device.html)
 
 #### Fork the application in Github
-* [Fork](https://guides.github.com/activities/forking/) [Alfresco Android project](https://github.com/Alfresco/alfresco-android-app/fork) in Github 
+* [Fork](https://guides.github.com/activities/forking/) the [Alfresco Android project](https://github.com/Alfresco/alfresco-android-app/fork) on GitHub 
 
-#### Import the project in Android Studio
-* VCS > Checkout from version control > Github
+#### Import the project into Android Studio
+* VCS > Checkout from version control > GitHub
 * Repository URL : **https://github.com/Alfresco/alfresco-android-app.git**
 * Clone
 
 
-## More informations
+## More information
 * [Android studio overview](https://developer.android.com/tools/studio/index.html)
