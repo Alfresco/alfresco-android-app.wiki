@@ -9,4 +9,4 @@ Follow those steps if you haven't install and configure Android Studio & checkou
 Describe how to create a custom application based on the official Application code base. This version can coexists with the Official Alfresco Application available on the Google play store.<br/>
 
 
-## [[Adding new Language]]
+## [[Additional Language]]
