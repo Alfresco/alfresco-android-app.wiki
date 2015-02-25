@@ -10,3 +10,4 @@ Describe how to create a custom application based on the official Application co
 
 
 ## [[Additional Language]]
+If you wish to provide support additional languages to be used in the application then it will be necessary to create new resources files.
