@@ -21,28 +21,38 @@ Alfresco Mobile connects to your Alfresco repository using your Alfresco log-in 
 Details on building can be found on the [Getting Started](https://github.com/Alfresco/alfresco-android-app/wiki/Getting-Started) page of the wiki.
 
 
-## Documentation
+## How are  organized the different git branches ? 
+
+The master branch is the current latest stable branch.
+
+Others branches are used for development of new features so their stability can not be guaranteed. Each branch name reflects a version number or feature name.
+
+Alternatively, it's possible to use one of the [tags](https://github.com/Alfresco/alfresco-android-app/tags) to build from source.
+
+## Where is the documentation ?
 
 Full user documentation can be found on [Alfresco Documentation website](http://docs.alfresco.com/android/topics/mobile-overview.html).
 
 More information can be found on our [developer portal](https://www.alfresco.com/develop), on our [website](https://www.alfresco.com/solutions/mobile-content-management), our [wiki](http://wiki.alfresco.com/wiki/Mobile) and [project wiki](https://github.com/Alfresco/alfresco-android-app/wiki).
 
 
-## Getting Help
+## If I need help ?
 
 If you are experiencing problems with the application or need help please consult the [Alfresco Mobile Forum](http://forums.alfresco.com/forum/end-user-discussions/alfresco-mobile).
 
 If you spot a bug please, then please raise an issue in our [JIRA](https://issues.alfresco.com/jira/browse/MOBILE/) or directly on [Github](https://github.com/Alfresco/alfresco-android-app/issues?q=is%3Aopen+sort%3Acreated-desc)
 
+Alfresco Customer can contact directly [Alfresco Support](http://www.alfresco.com/support) via the Alfresco Enterprise Network portal.
 
-## Contributions
+
+## How to Contribute ?
 
 If you would like to contribute code you can do so through GitHub by forking the repository and sending a pull request.<br/>
 When submitting code, please make every effort to follow existing conventions and style in order to keep the code as readable as possible.<br/>
 Before your code can be accepted into the project you must also sign the Individual Contributor License Agreement (CLA).
 
 
-## License
+## What's the code License ?
 
 
     Alfresco Mobile for Android 1.5
