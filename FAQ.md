@@ -12,4 +12,4 @@ Alternatively, it's possible to use one of the [tags](https://github.com/Alfresc
 
 #### What 3rd party librairies do you use ? 
 
-A complete list is available in **[[3rd Party Librairies]]** wiki page.
+A complete list is available in [[3rd Party Librairies]] wiki page.
