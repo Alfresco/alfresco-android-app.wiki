@@ -1,3 +1,12 @@
+#### How can I create a custom version ?
+
+In 4 steps : 
+* Install Android Studio
+* Fork the project
+* Import the project in Android Studio
+* Follow [[Customisation]] wiki page
+* Start coding !
+
 #### I know nothing about Android development. Where should I start ?
 
 [[Android Development Links]] is the right wiki page to start.
