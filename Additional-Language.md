@@ -21,6 +21,9 @@ Below a list of references files required to localized the application
 * [ScanSnap Module Strings](https://github.com/Alfresco/alfresco-android-app/blob/master/extensions/scansnap/src/main/res/values/scansnap_strings.xml)
 * [Samsung Module Strings](https://github.com/Alfresco/alfresco-android-app/blob/master/extensions/samsung/src/main/res/values/samsung_strings.xml)
 
+## Crowdin
+The community has also started **[Crowdin](https://crowdin.com/project/alfresco-mobile)** project. You will be able to find new languages package. 
+
 ## Add aditional language
 
 For each reference file, you need to
