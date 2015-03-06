@@ -1,6 +1,6 @@
 ## Librairies
 
-* [Alfresco Mobile SDK][1] v1.4.0 
+* [Alfresco Mobile SDK][10] v1.4.0 
 * [Picasso][1] v2.2.0 
 * [OkHTTP][9] v1.5.2
 * [Otto][7] v1.3.4
@@ -16,6 +16,7 @@ License
 
 __Apache 2.0 License__
 
+* [Alfresco Mobile SDK][10]
 * [Picasso][1]
 * [Otto][7]
 * [Android Split Pane Layout][2]	 
@@ -38,5 +39,6 @@ __MIT License__
 [7]: https://github.com/square/otto
 [8]: https://github.com/keyboardsurfer/Crouton
 [9]: https://github.com/square/okhttp
+[10]: https://github.com/Alfresco/alfresco-android-sdk
 
 
