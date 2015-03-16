@@ -1,4 +1,4 @@
-**_NB : Alfresco Mobile 1.5 has not been released yet. It's based on Alfresco Android SDK 1.4 which is also not been released for the moment. To build master branch you need to build master Android SDK master branch before all._**
+**_NB : Alfresco Mobile 1.5 has not been released yet. It's based on Alfresco Android SDK 1.4 which is also not been released for the moment. To build master branch you need to build master Android SDK master branch before building App master branch._**
 
 # Welcome to **Alfresco Android Application**.
 
