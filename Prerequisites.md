@@ -17,6 +17,27 @@ There's not only one solution to run an Android application. Below you will find
 * Repository URL : **https://github.com/Alfresco/alfresco-android-app.git**
 * Clone
 
+#### Populate Private keys
+The build process uses some private keys which are not present inside the source code. The missing keys contain information about 
+* how we sign the application as defined by [Signing Your Application](http://developer.android.com/tools/publishing/app-signing.html)
+* private key used for Alfresco Oauth Cloud as explained by [Alfresco Cloud Signup](http://www.alfresco.com/develop/cloud/signup)
+
+We use global gradle.properties file to import those key as defined in [Gradle Build Environment](https://gradle.org/docs/current/userguide/build_environment.html)
+
+Below you will find a sample of our global gradle.properties.
+
+```properties
+RELEASE_STORE_FILE=path/to/your/keystore/
+RELEASE_STORE_PASSWORD=password
+RELEASE_KEY_ALIAS=alias
+RELEASE_KEY_PASSWORD=passowrd
+
+## OAUTH KEYS (only if Alfresco Cloud is required)
+OAUTH_API_KEY=key
+OAUTH_API_SECRET=secret
+OAUTH_CALLBACK=http://www.alfresco.com/mobile-auth-callback.html
+OAUTH_SCOPE=public_api
+```
 
 ## More information
 * [Android studio overview](https://developer.android.com/tools/studio/index.html)
