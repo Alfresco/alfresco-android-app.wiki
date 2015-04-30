@@ -21,8 +21,8 @@ Since Alfresco Android 1.3 this feature is available in **"preview/non supported
 
 #### Samples
 
-* [[0.1: Simple Configuration]]
-* [0.1: Default Embedded configuration](https://github.com/Alfresco/alfresco-android-app/blob/master/alfresco-mobile-android/src/main/assets/Configuration/embedded_config.json)
+* [[Simple Configuration v0.1]]
+* [Default Embedded configuration v0.1](https://github.com/Alfresco/alfresco-android-app/blob/master/alfresco-mobile-android/src/main/assets/Configuration/embedded_config.json)
 
 ## [[Configuration Beta]]
 
