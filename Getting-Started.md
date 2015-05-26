@@ -25,14 +25,14 @@ Please follow the [[Prerequisites]] if you haven't Android Studio installed and 
 * Wait the end of the automatic build
 * Launch the application
 * APK is available at **Root project folder\alfresco-mobile-android\build\outputs\apk**
-* Your application file is : **alfresco-mobile-android-custom-release-1.5.0-SNAPSHOT.apk**
+* Your application file is : **alfresco-mobile-android-custom-release-X.X.X-SNAPSHOT.apk**
 
 #### In command line
 * Open a Command Prompt in root project folder
 * Tap and execute **gradlew assembleCustomRelease**
 * Wait the end of the build
 * Go to **Root project folder\alfresco-mobile-android\build\outputs\apk**
-* Your application file is : **alfresco-mobile-android-custom-release-1.5.0-SNAPSHOT.apk**
+* Your application file is : **alfresco-mobile-android-custom-release-X.X.X-SNAPSHOT.apk**
 
 ####More informations
 * [Building and Running from Android Studio](http://developer.android.com/tools/building/building-studio.html)
