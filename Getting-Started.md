@@ -14,9 +14,11 @@ Even if it's possible to create the Android application via gradle command line,
 #### In Android Studio
 Please follow the [[Prerequisites]] if you haven't Android Studio installed and configured.
 
+First you need to configure the type in gradle.properties
 * Open **gradle.properties** file
 * Find **DEFAULT_PUBLISH** key and replace **debug** value by **release** (if necessary)
 
+Next you need to change Build Variant Type
 * Open Build Variants View
 * Select **release** for **foundation** project
 * Select **customRelease** for **alfresco-mobile-android** project
@@ -30,7 +32,7 @@ Please follow the [[Prerequisites]] if you haven't Android Studio installed and 
 * APK is available at **Root project folder\alfresco-mobile-android\build\outputs\apk**
 * Your application file is : **alfresco-mobile-android-custom-release-X.X.X-SNAPSHOT.apk**
 
-*NB: The application can be build on Debug Mode or Release Mode. In Debug you can replace all previous mentions of * ***release*** & ***customRelease*** by ***debug*** and ***customDebug***.
+*NB: The application can be build on Debug Mode or Release Mode. In Debug you can replace all previous mentions of* ***release*** & ***customRelease*** by ***debug*** and ***customDebug***.
 
 
 #### In command line
