@@ -42,7 +42,33 @@ Next you need to change Build Variant Type
 * Go to **Root project folder\alfresco-mobile-android\build\outputs\apk**
 * Your application file is : **alfresco-mobile-android-custom-release-X.X.X-SNAPSHOT.apk**
 
-####More informations
+## Troubleshooting
+
+#### Samsung Dependencies
+
+If you encounter messages like
+```
+Failed to resolve: com.samsung.android:sdk:1.0.0
+Failed to resolve: com.samsung.android.sdk:pen:1.0.2
+```
+
+You can comment              
+```
+storeCompile project(':extensions:samsung')
+```
+in **alfresco-android-app\gradle.properties**
+
+and comment 
+```
+include ':extensions:samsung'
+```
+in **settings.gradle**
+
+After that **Rebuild/clean Project and/or Sync Project with Gradle Files** the project shouldn't integrate the Samsung module at all.
+
+
+
+##More informations
 * [Building and Running from Android Studio](http://developer.android.com/tools/building/building-studio.html)
 * [Building and Running from the Command Line](http://developer.android.com/tools/building/building-cmdline.html)
 
