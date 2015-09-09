@@ -15,9 +15,9 @@ If you wish to provide support additional languages to be used in the Applicatio
 ## Reference Files
 
 Below a list of references files required to localized the application
-* [Application Strings](https://github.com/Alfresco/alfresco-android-app/blob/master/alfresco-mobile-android/src/main/res/values/string.xml)
+* [Application Strings](https://github.com/Alfresco/alfresco-android-app/blob/master/alfresco-mobile-android/src/main/res/values/strings.xml)
 * [Application Configuration Strings](https://github.com/Alfresco/alfresco-android-app/blob/master/alfresco-mobile-android/src/main/assets/Configuration/Messages/en_embedded_strings.properties)
-* [Foundation Module Strings](https://github.com/Alfresco/alfresco-android-app/blob/master/platform/src/main/res/values/alfresco_strings.xml)
+* [Foundation Module Strings](https://github.com/Alfresco/alfresco-android-app/blob/master/platform/foundation/src/main/res/values/alfresco_strings.xml)
 * [ScanSnap Module Strings](https://github.com/Alfresco/alfresco-android-app/blob/master/extensions/scansnap/src/main/res/values/scansnap_strings.xml)
 * [Samsung Module Strings](https://github.com/Alfresco/alfresco-android-app/blob/master/extensions/samsung/src/main/res/values/samsung_strings.xml)
 
