@@ -6,6 +6,20 @@ It requires any code modification or any customisation on the application side. 
 #### Remarks
 Since Alfresco Android 1.3 this feature is available in **"preview/non supported"** mode. 
 
+## [[Configuration v0.2]]
+
+#### Prerequisites
+
+* Alfresco Server **4.0+**
+* Alfresco Android **1.6+** 
+
+#### Features 
+
+* Configure Repository Information
+* Configure Main Menu
+* Configure Views
+* Configure Features
+
 ## [[Configuration v0.1]]
 
 #### Prerequisites
