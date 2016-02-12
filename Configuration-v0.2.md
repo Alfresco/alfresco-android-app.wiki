@@ -96,8 +96,8 @@ Info is **mandatory**
 ```
 
 ***Important****: 
-- Alfresco Android 1.5 supports only schema-version = 0.1*
-- Alfresco Android 1.6+ supports schema-version = 0.1 & 0.2*
+- Alfresco Android 1.5 supports only schema-version = **0.1**
+- Alfresco Android 1.6+ supports schema-version = **0.1** & **0.2**
 
 ***
 
@@ -132,7 +132,7 @@ Types are predefined by the mobile application and can optionally allows extra p
 
 #### Feature Types
 
-**Activities**
+**Analytics**
 <table>
   <tr align="center">
     <th colspan="1">org.alfresco.client.view.activities</th>
