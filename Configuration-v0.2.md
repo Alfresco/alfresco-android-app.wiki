@@ -135,7 +135,7 @@ Types are predefined by the mobile application and can optionally allows extra p
 **Analytics**
 <table>
   <tr align="center">
-    <th colspan="1">org.alfresco.client.view.activities</th>
+    <th colspan="1">org.alfresco.client.feature.analytics</th>
   </tr>
   <tr>
     <td colspan="1">Enable or disable Analytics.</td>
