@@ -1,4 +1,4 @@
-## Librairies
+## Libraries
 
 * [Alfresco Mobile SDK][10] v1.4.0 
 * [Picasso][1] v2.2.0 
